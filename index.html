@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/gh/Alaev-Co/snowflakes/dist/snow.min.css" rel="stylesheet">
+  <title>New Year!!!</title>
+</head>
+<body>
+  <main>
+    <div class="timer-container">
+      <p class="caption">The New Year is Coming Soon...</p>
+      <div id="clock">
+        <span class="hour">hh</span>:<span class="min">mm</span>:<span class="sec">ss</span>
+      </div>
+      <button class="confetti">Добавить конфетти!</button>
+    </div>
+    <audio id="soundEffect" src="./kuranti.mp3"></audio> 
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/Alaev-Co/snowflakes/dist/Snow.min.js"></script>
+  <script>
+    new Snow ({
+      iconColor: '#FFFFFF'
+    });
+  </script>
+  <script src="./index.js"></script>
+</body>
+</html>
